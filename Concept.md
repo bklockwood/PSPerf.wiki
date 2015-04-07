@@ -1,4 +1,4 @@
-The folks at Stack Exchange built a monitoring tool whose output looks like that shown below.
+The folks at Stack Exchange built a [monitoring tool](http://blog.serverfault.com/2013/09/05/homegrown-devops-tools-at-stack-exchange/) whose output looks like that shown below.
 
 I want to create something similar, using PowerShell, but based on different perfmon counters. 
 
