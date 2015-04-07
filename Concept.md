@@ -2,7 +2,9 @@ The folks at Stack Exchange built a monitoring tool whose output looks like that
 
 I want to create something similar, using PowerShell, but based on different perfmon counters. 
 
-These counters don't require a person looking at the graph to know how much memory or disk a system has. The idea here is simply to show whether a system is clearly overtaxed (that is, using more resources than are available to it). The perfmon counters come from my old, old [Perfmon Top Ten Counters](http://www.itcookbook.net/blog/old-blog-entries/windows-perfmon-the-top-ten-counters) article, and might be changed at a later date.
+These counters don't require a person looking at the graph to know how much CPU, RAM, disk, or network bandwidth a system has. The idea here is simply to show whether a system is clearly overtaxed (that is, using more resources than are available to it), so as to be able to judge health over time. A system which remains overtaxed over a period of days or weeks would be a candidate for resource balancing: that is, either remove some workload, or upgrade the RAM/disk/CPU/bandwidth available to it.
+
+The perfmon counters come from my old, old [Perfmon Top Ten Counters](http://www.itcookbook.net/blog/old-blog-entries/windows-perfmon-the-top-ten-counters) article, and might be changed at a later date.
 
 * **Processor utilization**
   * System\Processor Queue Length - number of threads queued and waiting for time on the CPU. Divide this by the number of CPUs in the system. If the answer is less than 10, the system is most likely running well.
