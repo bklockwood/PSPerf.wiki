@@ -6,7 +6,7 @@ These counters don't require a person looking at the graph to know how much CPU,
 
 ***
 
-PSPerf will create the web page and update it at a settable time interval. It can be placed on any web server.
+PSPerf will create the web page and update it at a settable time interval. It can be placed on any web server that PowerShell can write a file to.
 
 Here's a simple mockup of the end product I am looking to build:
 ![statusdashboard](http://i.imgur.com/mrBsX2J.png)
