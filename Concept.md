@@ -32,3 +32,9 @@ The **Gilligan** server is doing OK on CPU, but its mem and disk1 graphs are 'fl
 **Professor** is greatly overloading all of his resources much of the time. 
 
  **MrHowell** is in great shape all the time. It's nice to be rich and have everything you need.
+
+***
+When I get the above working well, there are two more things I'd like to chart for each server:
+
+* Disk space used. Simple bar chart, 0-100%. And a number showing GB free.
+* Event log errors. Probably a line graph showing number of errors combined from the System and Application graphs.
