@@ -1,10 +1,8 @@
 The folks at Stack Exchange built a [monitoring tool](http://blog.serverfault.com/2013/09/05/homegrown-devops-tools-at-stack-exchange/) that gave me some ideas. I like that it gives just one line of status for each server, showing the most critical things you need to know about a server's health: CPU usage, memory usage, network throughput. 
 
-I want to create something similar, using PowerShell, but based on different perfmon counters. 
+I want to create something similar, using PowerShell, but based on different perfmon counters - the ones from my old, old [Perfmon Top Ten Counters](http://www.itcookbook.net/blog/old-blog-entries/windows-perfmon-the-top-ten-counters) article.
 
 These counters don't require a person looking at the graph to know how much CPU, RAM, disk, or network bandwidth a system has. The idea here is simply to show whether a system is clearly overtaxed (that is, using more resources than are available to it), so as to be able to judge health over time. A system which remains overtaxed over a period of days or weeks would be a candidate for resource balancing: that is, either remove some workload, or upgrade the RAM/disk/CPU/bandwidth available to it.
-
-The perfmon counters come from my old, old [Perfmon Top Ten Counters](http://www.itcookbook.net/blog/old-blog-entries/windows-perfmon-the-top-ten-counters) article, and might be changed at a later date.
 
 ***
 
