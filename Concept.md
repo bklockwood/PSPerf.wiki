@@ -8,7 +8,7 @@ These counters don't require a person looking at the graph to know how much CPU,
 
 PSPerf will create the web page and update it at a settable time interval. It can be placed on any web server that PowerShell can write a file to.
 
-Here's a simple mockup of the end product I am looking to build:
+Here's a simple mockup (using random, generated data) of the end product I am looking to build:
 ![psperf](http://i.imgur.com/BtBWvtj.png)
 
 The graphs tell a story. Each graph-line shows the last 24 hours of operation for that server; performance is checked every 5 minutes. As you look at this graph, it's important to remember that this is **not** like the %cpu counter. A CPU at 99% utilization with a queue length of 0 is fine; it's handling all the work it is given, as the work comes in. No work is lining up and waiting while the CPU is busy with other tasks. Conversely, CPU queues higher than 10 signify a lot of work sitting around waiting for the CPU.
