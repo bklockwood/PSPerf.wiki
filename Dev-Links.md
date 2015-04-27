@@ -5,3 +5,4 @@ Searching around for usable code samples.
 * [rrdtool and powershell](http://jume.nl/articles/vsphere/3-using-rrdtool-and-powershell-to-plot-performance-graphs) might be a good idea for keeping longer-term data. Or I might just build a page for each server, put a table on that page, and build a table that has one line per day of server history.
 * [perf counters on non-English systems](http://www.powershellmagazine.com/2013/07/19/querying-performance-counters-from-powershell/)
 * need some links for troubleshooting remote perfmon issues.
+* Don Jones' free ebook on [Creating HTML reports in PowerShell](https://www.penflip.com/powershellorg/creating-html-reports-in-powershell)
