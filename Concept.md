@@ -39,3 +39,5 @@ When I get the above working well, there are a few more things I'd like to chart
 * Disk space used. Bar chart with wide bars, each 0-100%. And a number showing GB free.
 * Event log errors. Probably a line graph showing number of errors combined from the System and Application graphs.
 * Downtime. Simple bar chart. Red below baseline when offline, green above baseline when online.
+* Show whether "reboot needed"
+* Show number of outstanding Windows Updates.
