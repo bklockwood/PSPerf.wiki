@@ -1,3 +1,5 @@
+test server is s1
+
 Searching around for usable code samples.
 
 * [jQuery Sparklines](http://omnipotent.net/jquery.sparkline/#s-about) built by Splunk. It's what I'm using. There is a [github repo](https://github.com/gwatts/jquery.sparkline).
