@@ -17,3 +17,4 @@ test server is s1
 * SurlyAdmin on [creating html reports](http://thesurlyadmin.com/2013/01/21/how-to-create-html-reports/) from PS
 * [CommonMark](http://commonmark.org/) [markdown-it](https://github.com/markdown-it/markdown-it) for potential web-based editing of config file. [jsdelivr](http://www.jsdelivr.com/#!markdown-it)
 * [StackExchange statusdashboard](http://blog.serverfault.com/files/2013/08/statusdashboardscreen-png.png) inspired me.
+* [Using Network Monitor to View Trace ETL Files](https://technet.microsoft.com/en-us/library/ee918707(v=ws.10).aspx)
