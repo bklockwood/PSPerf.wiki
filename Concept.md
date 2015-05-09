@@ -4,6 +4,7 @@ I want to create something similar, using PowerShell, but based on different per
 
 These counters don't require a person looking at the graph to know how much CPU, RAM, disk, or network bandwidth a system has. The idea here is simply to show whether a system is clearly overtaxed (that is, using more resources than are available to it), so as to be able to judge health over time. A system which remains overtaxed over a period of days or weeks would be a candidate for resource balancing: that is, either remove some workload, or upgrade the RAM/disk/CPU/bandwidth available to it.
 
+Disk objects also have bar-charts showing the percentage of disk space used. 
 ***
 
 PSPerf will create the web page and update it at a settable time interval. It can be placed on any web server that PowerShell can write a file to.
