@@ -1,4 +1,4 @@
-The folks at Stack Exchange built a [monitoring tool](http://blog.serverfault.com/2013/09/05/homegrown-devops-tools-at-stack-exchange/) that gave me some ideas. I like that it gives just one line of status for each server, showing the most critical things you need to know about a server's health: CPU usage, memory usage, network throughput. 
+The folks at Stack Exchange built a [monitoring tool](http://blog.serverfault.com/2013/09/05/homegrown-devops-tools-at-stack-exchange/) that gave me some ideas. I like that it gives just one line of status for each server, showing the most critical things you need to know about a server's overall health.
 
 I want to create something similar, using PowerShell, but based on different perfmon counters - the ones from my old, old [Perfmon Top Ten Counters](http://www.itcookbook.net/blog/old-blog-entries/windows-perfmon-the-top-ten-counters) article. You read these graphs a little differently than the standard %cpu graph everyone loves, but once you grok it, it's a snap. Because it's super-simple: a flat line at the bottom of the graph means the resource is not over-utilized. Anything above zero is a bottleneck. 
 
