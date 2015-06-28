@@ -8,7 +8,7 @@ Here's a brief annotated example.
 
 ````
 [files] 
-htmlfile=htmlfile=C:\Users\bryanda\PSPerf.html
+htmlfile=C:\Users\bryanda\PSPerf.html
 # htmlfile is the full path to the output html file (final web page)
 datafile=C:\Users\bryanda\datastore.clixml
 # datafile is the full path the file where PSPerf stores data. Must be *.clixml
