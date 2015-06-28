@@ -15,8 +15,8 @@ datafile=C:\Users\bryanda\datastore.clixml
 
 [defaults]
 # each polled target will use these defaults, unless the target has its own section with different values
-counters='\System\Processor Queue Length','\Memory\Pages Input/Sec','\LogicalDisk(*)\Avg. Disk Queue Length'
-#the perfmon counters to read. comma separated, each enclosed in single quotes.
+counters=\System\Processor Queue Length,\Memory\Pages Input/Sec,\LogicalDisk(*)\Avg. Disk Queue Length
+# above are the perfmon counters to read. comma separated, no quotes.
 cpuqueue=20
 pagespersec=200
 username="bobdole"
