@@ -13,6 +13,8 @@ The contents of $StorageHash are:
     * value, value, value
   * MemQueue (arraylist)
     * value, value, value
+  * Events (arraylist)
+    * value, value, value
 
 ***
 
