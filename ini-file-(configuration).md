@@ -15,8 +15,8 @@ datafile=C:\Users\bryanda\datastore.clixml
 
 [defaults]
 ; each polled target will use these defaults, unless the target has its own section with different values
-counters=\System\Processor Queue Length,\Memory\Pages Input/Sec,\LogicalDisk(*)\Avg. Disk Queue Length
-; above are the perfmon counters to read. comma separated, no quotes.
+disks=C:
+; above are the disks to check. comma separated, no quotes.
 cpuqueue=20
 pagespersec=200
 username="bobdole"
@@ -30,5 +30,6 @@ computer6=
 
 [computer6]
 ; this optional section includes non-default settings for the target PC named 'computer6'
+disks=C:,D:
 username="joebiden"
 password="monkeybusiness"
