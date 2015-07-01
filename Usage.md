@@ -11,5 +11,5 @@ To use this script:
 
 Once you have it configured the way you want, schedule the script to run as often as you like. I wouldn't recommend increments shorter than 30 seconds.
 
-Problems? File an issue. 
+Problems? Questions? Bug reports, feature requests? File an issue. Please, I'm dying for some feedback here!
 
