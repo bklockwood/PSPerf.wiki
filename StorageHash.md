@@ -15,6 +15,9 @@ The contents of $StorageHash are:
     * value, value, value
   * Events (arraylist)
     * value, value, value
+  * down (hashtable)
+    * timestamp (if target is down, timestamp when first detected. if up, this value is removed)
+
 
 ***
 
