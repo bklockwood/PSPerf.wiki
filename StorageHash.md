@@ -5,16 +5,18 @@ The contents of $StorageHash are:
 * _target_ (hashtable)
   * DiskQueue (hashtable)
     * _driveletter_ (arraylist)
-      * value,value,value 
+      * value,value,value...
   * DiskFree (hashtable)
     * _driveletter_ (arraylist)
-      * value,value,value
+      * value,value,value...
   * CpuQueue (arraylist)
-    * value, value, value
+    * value, value, value...
   * MemQueue (arraylist)
-    * value, value, value
+    * value, value, value...
   * Events (arraylist)
-    * value, value, value
+    * value, value, value...
+  * RebootPending (arraylist)
+    * value, value, value...
   * down (hashtable)
     * timestamp (if target is down, timestamp when first detected. if up, this value is removed)
 
