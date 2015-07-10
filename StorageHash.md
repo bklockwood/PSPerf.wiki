@@ -16,7 +16,7 @@ The contents of $StorageHash are:
   * Events (arraylist)
     * value, value, value...
   * RebootPending (hashtable)
-    * timestamp (if reboot is pending, timestamp when first detected. if not, this value is removed)
+    * timestamp *or* $false (if reboot is pending, timestamp when first detected. if not, $false)
   * down (hashtable)
     * timestamp (if target is down, timestamp when first detected. if up, this value is removed)
 
