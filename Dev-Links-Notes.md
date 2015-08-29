@@ -10,6 +10,7 @@ test server is s1
 (http://www.jsdelivr.com/#!jquery.sparkline)
   * I am using the FortesSolutions [fork](https://github.com/FortesSolutions/jquery.sparkline), though, because stacked graphs work better. [See issue #19](https://github.com/bklockwood/PSPerf/issues/19)
 * [jQuery](http://jquery.com/) is needed by the sparkline builder. [jsdelivr](http://www.jsdelivr.com/#!jquery)
+* [JavaScript symbols](http://stackoverflow.com/questions/9549780/what-does-this-symbol-mean-in-javascript)
 * Oliver Lipkau's excellent [Psini](https://github.com/lipkau/PsIni)
 * [rrdtool and powershell](http://jume.nl/articles/vsphere/3-using-rrdtool-and-powershell-to-plot-performance-graphs) might be a good idea for keeping longer-term data. Or I might just build a page for each server, put a table on that page, and build a table that has one line per day of server history.
 * [perf counters on non-English systems](http://www.powershellmagazine.com/2013/07/19/querying-performance-counters-from-powershell/)
