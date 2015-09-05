@@ -3,7 +3,7 @@ The folks at Stack Exchange built a [monitoring tool](http://blog.serverfault.co
 I want to create something similar, using PowerShell, but based on different perfmon counters - the ones from my old, old [Perfmon Top Ten Counters](http://www.itcookbook.net/blog/old-blog-entries/windows-perfmon-the-top-ten-counters) article. You read these graphs a little differently than the standard %cpu graph everyone loves, but once you grok it, it's a snap. Because it's super-simple: a flat line at the bottom of the graph means the resource is not over-utilized. Anything above zero is a bottleneck. 
 
 Here's a simple mockup (using real data from my test lab) of the end product I am looking to build:
-![psperf](http://i.imgur.com/A7I7xy7.png)
+![psperf](http://i.imgur.com/Z9hhA25.png)
 
 Many status graphs require the reader to know a lot about systems administration to understand what they are seeing. But to read the line graphs in this chart, the main thing you need to know is:
 
@@ -22,4 +22,3 @@ All graphs on this page work like that. ***When any line to comes up from the "f
 Ideally all graphs would flatline at the bottom all the time, showing that no resource is being asked to work harder than it can, creating 'wait states' for whatever services run on this server. But of course the real world never seems to work that way! It's just like the supermarket: sometimes you walk right up to a cash register where the checker had no other customers and can instantly serve you. Other times, you wait awhile in line before you can pay for your groceries. As system administrators, it's our goal to have short lines waiting to be served by the CPU, memory, and disk resources in a server. But money is not infinite, as we can't always over-provision our servers, so graphs get spiky.
 
 Disk objects also have bar-charts showing the percentage of disk space used.
-
