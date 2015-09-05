@@ -2,7 +2,7 @@ The folks at Stack Exchange built a [monitoring tool](http://blog.serverfault.co
 
 I want to create something similar, using PowerShell, but based on different perfmon counters - the ones from my old, old [Perfmon Top Ten Counters](http://www.itcookbook.net/blog/old-blog-entries/windows-perfmon-the-top-ten-counters) article. You read these graphs a little differently than the standard %cpu graph everyone loves, but once you grok it, it's a snap. Because it's super-simple: a flat line at the bottom of the graph means the resource is not over-utilized. Anything above zero is a bottleneck. 
 
-Here's a simple mockup (using real data from my test lab) of the end product I am looking to build:
+Here's a a recent screenshot of PSPerf running against a few systems in my home:
 ![psperf](http://i.imgur.com/Z9hhA25.png)
 
 Many status graphs require the reader to know a lot about systems administration to understand what they are seeing. But to read the line graphs in this chart, the main thing you need to know is:
