@@ -7,3 +7,5 @@ As long as PSRemoting is [enabled](https://technet.microsoft.com/en-us/library/h
 **Remote computer in different domain (or no domain)**
 
 This is a little trickier. (more coming)
+
+[Working with Passwords, Secure Strings and Credentials in Windows PowerShell](http://social.technet.microsoft.com/wiki/contents/articles/4546.working-with-passwords-secure-strings-and-credentials-in-windows-powershell.aspx#Create_PSCredentials)
