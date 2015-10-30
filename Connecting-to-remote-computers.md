@@ -21,6 +21,8 @@ If these four conditions are not met, a PowerShell Remoting Session (pssession) 
 
 ![Test-PsRemoting](http://i.imgur.com/R0NYoRf.png)
 
+(write more: how to actually configure PsPerf to poll a system outside its domain, using PsPerfCred's Add-PSCredText function)
+
 
 ### A few references
 * [Working with Passwords, Secure Strings and Credentials in Windows PowerShell](http://social.technet.microsoft.com/wiki/contents/articles/4546.working-with-passwords-secure-strings-and-credentials-in-windows-powershell.aspx#Create_PSCredentials)
